@@ -35,7 +35,7 @@ export default function HomePage() {
                   <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
                 </svg>
               </div>
-              <span className="text-2xl font-extrabold tracking-tighter">OPSORE</span>
+              <span className="text-2xl font-extrabold tracking-tighter">OPSORE </span>
             </a>
             <div className="hidden lg:flex items-center gap-6 text-sm font-bold text-slate-500">
               <a href="#solutions" className="hover:text-indigo-600 transition-colors">Solutions</a>
