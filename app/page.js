@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
 
 export default function HomePage() {
@@ -46,9 +47,7 @@ export default function HomePage() {
             </div>
           </div>
           <div className="flex items-center gap-4">
-            <button className="hidden md:block text-sm font-bold text-slate-600 hover:text-indigo-600">Login</button>
-            <a href="#contact" className="bg-indigo-600 text-white text-sm font-bold px-6 py-3 rounded-xl hover:bg-indigo-700 transition-all shadow-lg shadow-indigo-200">Book a Demo</a>
-            <a href="#contact" className="bg-slate-900 text-white text-sm font-bold px-6 py-3 rounded-xl hover:bg-slate-800 transition-all shadow-lg shadow-slate-200">Contact Us</a>
+            <Link href="/book-demo" className="bg-indigo-600 text-white text-sm font-bold px-6 py-3 rounded-xl hover:bg-indigo-700 transition-all shadow-lg shadow-indigo-200">Book  a  demo</Link>
           </div>
         </div>
       </nav>
@@ -620,96 +619,6 @@ export default function HomePage() {
                 Absolutely. We offer an additional 40% discount for registered non-profits, educational institutions, and startups under $1M in funding. Contact our support team for a custom quote.
               </p>
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* CONTACT US */}
-      <section id="contact" className="py-28 bg-slate-50">
-        <div className="max-w-5xl mx-auto px-6">
-          <div className="bg-white rounded-[3rem] p-12 shadow-2xl border border-slate-200">
-            <div className="mb-12 text-center">
-              <h2 className="text-4xl font-extrabold mb-4">Contact Us</h2>
-              <p className="text-slate-500 text-lg">Send your message directly to our team and we will follow up via email.</p>
-            </div>
-            <form onSubmit={handleSubmit} className="grid gap-6">
-              <div className="grid md:grid-cols-2 gap-6">
-                <label className="space-y-2">
-                  <span className="text-sm font-semibold text-slate-700">Full Name</span>
-                  <input
-                    required
-                    type="text"
-                    name="fullName"
-                    value={contact.fullName}
-                    onChange={handleChange}
-                    className="w-full rounded-2xl border border-slate-200 px-4 py-3 text-sm text-slate-900 focus:border-indigo-600 focus:outline-none"
-                  />
-                </label>
-                <label className="space-y-2">
-                  <span className="text-sm font-semibold text-slate-700">Company Name</span>
-                  <input
-                    required
-                    type="text"
-                    name="companyName"
-                    value={contact.companyName}
-                    onChange={handleChange}
-                    className="w-full rounded-2xl border border-slate-200 px-4 py-3 text-sm text-slate-900 focus:border-indigo-600 focus:outline-none"
-                  />
-                </label>
-              </div>
-              <div className="grid md:grid-cols-2 gap-6">
-                <label className="space-y-2">
-                  <span className="text-sm font-semibold text-slate-700">Email ID</span>
-                  <input
-                    required
-                    type="email"
-                    name="email"
-                    value={contact.email}
-                    onChange={handleChange}
-                    className="w-full rounded-2xl border border-slate-200 px-4 py-3 text-sm text-slate-900 focus:border-indigo-600 focus:outline-none"
-                  />
-                </label>
-                <label className="space-y-2">
-                  <span className="text-sm font-semibold text-slate-700">Number of Employees</span>
-                  <input
-                    required
-                    type="text"
-                    name="employees"
-                    value={contact.employees}
-                    onChange={handleChange}
-                    className="w-full rounded-2xl border border-slate-200 px-4 py-3 text-sm text-slate-900 focus:border-indigo-600 focus:outline-none"
-                  />
-                </label>
-              </div>
-              <label className="space-y-2">
-                <span className="text-sm font-semibold text-slate-700">Subject</span>
-                <input
-                  required
-                  type="text"
-                  name="subject"
-                  value={contact.subject}
-                  onChange={handleChange}
-                  className="w-full rounded-2xl border border-slate-200 px-4 py-3 text-sm text-slate-900 focus:border-indigo-600 focus:outline-none"
-                />
-              </label>
-              <label className="space-y-2">
-                <span className="text-sm font-semibold text-slate-700">Message</span>
-                <textarea
-                  required
-                  name="message"
-                  value={contact.message}
-                  onChange={handleChange}
-                  rows="6"
-                  className="w-full rounded-3xl border border-slate-200 px-4 py-4 text-sm text-slate-900 focus:border-indigo-600 focus:outline-none"
-                />
-              </label>
-              <button
-                type="submit"
-                className="w-full md:w-auto px-8 py-4 bg-indigo-600 text-white rounded-3xl font-bold hover:bg-indigo-700 transition-all"
-              >
-                Send Message
-              </button>
-            </form>
           </div>
         </div>
       </section>
